@@ -27,22 +27,28 @@ PROFILE = {
     "phone": "+971 56 322 7276",
     "location": "Dubai, UAE",
     "linkedin": "linkedin.com/in/gordonmcarthur",
-    "headline": "Technical Operations | Product Management | OEM Account & Partner Management",
+    "headline": "Technical Operations Director | Strategic Partnerships | Digital Transformation | MENA & Africa",
     "availability": "Immediate (1 month notice)",
     "work_rights": "UAE Employment Visa — transferable",
     "languages": ["English (Native)", "German (Fluent)", "Afrikaans (Fluent)"],
     "summary": (
-        "Technical operations leader with 30+ years across the full mobile ecosystem, having held senior "
-        "roles on all three sides of the industry: operator (Vodacom), OEM (Samsung, Sony Mobile/Sony "
-        "Ericsson, Lenovo/Motorola), and technology platform (PayJoy). Currently Head of Technical "
-        "Operations — MENA at Samsung Electronics, Dubai, leading regional technology operations, IoT and "
-        "5G device ecosystems, carrier technical relationships, and operational analytics across 20+ markets. "
-        "OEM account and partner management record includes: restarting the MTN account for Sony Mobile "
-        "during a global restructure, growing the Cell C account to 5% of South African business, "
-        "relaunching the Motorola brand into four South African operators, and owning operator and "
-        "distribution partnerships across five African markets at PayJoy. MBA from Hult International "
-        "Business School (Dubai) and PGP in Data Science & Business Analytics from McCombs School of "
-        "Business, UT Austin. Fluent in English, German, and Afrikaans."
+        "Director-level professional with 30+ years across the mobile technology ecosystem, targeting senior "
+        "roles across: Technical Operations, Strategic Partnerships & Account Management, Digital "
+        "Transformation & Programme Delivery, and General/Regional Management. Career spans all three sides "
+        "of the industry: operator (Vodacom), OEM (Samsung, Sony Mobile/Sony Ericsson, Lenovo/Motorola), and "
+        "technology platform (PayJoy). Currently Head of Technical Operations — MENA at Samsung Electronics, "
+        "Dubai, leading regional technology operations, IoT and 5G device ecosystems, carrier technical "
+        "relationships, and operational analytics across 20+ markets. "
+        "Account and partnership record: restarted the MTN account for Sony Mobile during global restructure; "
+        "grew Cell C to 5% of South African business; relaunched Motorola into four South African operators; "
+        "owned operator and distribution partnerships across five African markets at PayJoy (300K+ unit sales "
+        "target, team scaled from 2 to 70+). "
+        "Digital transformation and programme delivery: led Samsung MENA reporting digitalisation (60% time "
+        "reduction via automated BI), designed PayJoy Africa's complete digital operations infrastructure "
+        "from scratch (5x volume growth), championed Agile adoption at Lenovo/Motorola. "
+        "MBA from Hult International Business School (Dubai), PGP in Data Science & Business Analytics from "
+        "McCombs School of Business, UT Austin. Fluent in English, German, and Afrikaans. "
+        "Immediate availability, UAE Employment Visa transferable."
     ),
     "experience": [
         {
@@ -199,22 +205,39 @@ PROFILE = {
     ],
 }
 
-# Job search queries tuned to Gordon's profile and target market
+# Job search queries — fallback list used if Claude query generation fails.
+# Covers all target role categories; the dynamic generator distributes across them each run.
 SEARCH_QUERIES = [
-    # --- Technical Operations ---
+    # Technical Operations
     "Head of Technical Operations MENA Dubai",
-    "Director Technical Operations Telecom UAE",
-    "Senior Manager Technical Operations IoT 5G Dubai",
-    # --- Product Management ---
-    "Head of Product Management Mobile Devices UAE",
-    "Senior Product Manager Consumer Electronics MENA",
-    "Director Product Management Telecommunications Dubai",
-    "Head of Portfolio Management Mobile Technology UAE",
-    # --- Account & Partner Management ---
-    "Director OEM Account Management Middle East",
-    "Head of Partner Management Mobile Technology MENA",
-    "Senior Account Manager Telecom OEM Dubai",
-    # --- Cross-functional / Leadership ---
-    "Head of MENA Operations Mobile Technology",
-    "Regional Director Operations Product Telecommunications UAE",
+    "Director Technical Operations IoT 5G UAE",
+    # Product Management
+    "Head of Product Management Mobile Devices MENA",
+    "Director Product Management Consumer Electronics UAE",
+    # Account Management
+    "Senior Account Manager Technology OEM Dubai",
+    "Key Account Manager Telecom Mobile UAE",
+    "Strategic Account Manager Enterprise Technology MENA",
+    # Partnerships & Alliances
+    "Partner Manager Mobile Technology UAE Dubai",
+    "Alliance Manager Channel Director Telecom MENA",
+    "Channel Development Manager Consumer Electronics UAE",
+    # Digital Transformation
+    "Digital Transformation Manager Technology Dubai",
+    "Head of Digital Operations UAE MENA",
+    # Technology & General Management
+    "Head of Technology Mobile IoT Dubai",
+    "General Manager Technology MENA UAE",
+    "Country Manager Mobile Technology Dubai",
+    # Project & Programme Delivery
+    "Programme Manager Technical Delivery UAE Dubai",
+    "Senior Project Manager Digital Transformation MENA",
+    "Delivery Manager Technical Operations UAE",
+    # Data & Analytics
+    "Head of Analytics Technology Operations Dubai",
+    "Business Intelligence Manager MENA UAE",
+    # Consulting & Solutions
+    "Technology Consultant Senior Manager UAE",
+    "Management Consultant Technology Transformation MENA",
+    "Solutions Sales Manager Technology MENA Dubai",
 ]

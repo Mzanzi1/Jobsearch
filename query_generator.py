@@ -46,11 +46,18 @@ Generate exactly {count} Google Jobs search query strings that will surface rele
 
 Rules:
 - Each query must be something you'd type directly into Google Jobs or LinkedIn Jobs
-- IMPORTANT: Distribute queries EQUALLY across these three disciplines — roughly {count // 3} queries each:
-  1. Technical Operations (Head of Technical Operations, Director of Operations, Regional Operations Manager, VP Operations)
-  2. Product Management (Head of Product Management, Senior Product Manager, Director of Product, Portfolio Manager — mobile/telecom/IoT/consumer electronics)
-  3. OEM Account & Partner Management (OEM Account Manager, Partner Manager, Channel Director, BD Director — telecom/mobile/tech)
-- Cover a range of seniority levels (Head, Director, Senior Manager, VP) within each discipline
+- Distribute queries across these target role categories — cover at least 4-5 different categories per run:
+  1. Technical Operations (Head of Technical Operations, Director of Operations, VP Operations)
+  2. Product Management (Head of Product, Senior PM, Portfolio Manager — mobile/telecom/IoT/devices)
+  3. Account Management (Senior Account Manager, Key Account Manager, Strategic Account Manager, National Account Manager)
+  4. Partnerships & Alliances (Partner Manager, Alliance Manager, Channel Manager, Channel Development Manager)
+  5. Digital Transformation (Digital Transformation Manager, Head of Digital, Digital Operations Manager)
+  6. Technology Management (Head of Technology, Technology Manager, Technical Director)
+  7. Project & Programme Delivery (Programme Manager, Delivery Manager, Technical Programme Manager, PMO Director)
+  8. General & Regional Management (General Manager, Country Manager, Regional Manager, Regional Director)
+  9. Data, Analytics & Consulting (Head of Analytics, Business Intelligence Manager, Technology Consultant, Management Consultant, Solutions Sales Manager)
+- Do NOT put all queries into just one or two categories — spread across at least 4-5 categories per run
+- Cover a range of seniority levels (Head, Director, Senior Manager, VP) within each query
 - Tailor queries to the job market context of {location} — relevant industries, major employers, typical role titles
 - Vary the role titles — do NOT repeat the same role with just a different location keyword
 - Return ONLY a JSON array of strings — no explanation, no markdown

@@ -15,6 +15,40 @@ logger = logging.getLogger(__name__)
 
 _PDFLATEX = "/usr/local/texlive/2026/bin/universal-darwin/pdflatex"
 
+_DIR = os.path.dirname(os.path.abspath(__file__))
+_CV_OPS = os.path.join(_DIR, "cv_ops.tex")
+_CV_PARTNERSHIPS = os.path.join(_DIR, "cv_partnerships.tex")
+_CV_TRANSFORMATION = os.path.join(_DIR, "cv_transformation.tex")
+
+# Keyword sets for CV routing — scored against job title + first 600 chars of description
+_PARTNERSHIPS_KW = {
+    "account manager", "account management", "key account", "strategic account",
+    "national account", "partner manager", "alliance manager", "channel manager",
+    "channel director", "channel development", "customer success", "solutions sales",
+    "business development", "sales director", "commercial director", "general manager",
+    "country manager", "regional manager",
+}
+_TRANSFORMATION_KW = {
+    "transformation", "programme manager", "program manager", "project manager",
+    "pmo", "delivery manager", "technical programme", "consultant", "consulting",
+    "analytics manager", "business intelligence", "head of analytics", "data manager",
+    "process improvement", "digital operations", "digital transformation", "head of digital",
+}
+
+
+def _select_cv_template(job: dict) -> str:
+    text = (job.get("title", "") + " " + job.get("description", "")[:600]).lower()
+    p = sum(1 for kw in _PARTNERSHIPS_KW if kw in text)
+    t = sum(1 for kw in _TRANSFORMATION_KW if kw in text)
+    if p > t:
+        tmpl = _CV_PARTNERSHIPS
+    elif t > 0:
+        tmpl = _CV_TRANSFORMATION
+    else:
+        tmpl = _CV_OPS
+    logger.info(f"         CV variant: {os.path.basename(tmpl)} (p={p}, t={t})")
+    return tmpl
+
 
 def _compile_pdf(tex_path: str, output_dir: str):
     """Compile a .tex file to PDF. Returns the PDF path on success, None on failure."""
@@ -69,20 +103,18 @@ def _safe_filename(company: str) -> str:
     return re.sub(r"[^\w\-]", "_", company)[:40]
 
 
-_CV_TEMPLATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cv_master.tex")
-
-
 def generate_latex_resume(profile: dict, job: dict, output_dir: str) -> str:
     os.makedirs(output_dir, exist_ok=True)
 
+    template = _select_cv_template(job)
     fname = f"resume_{_safe_filename(job['company'])}_{datetime.now().strftime('%Y%m%d')}.tex"
     fpath = os.path.join(output_dir, fname)
 
     try:
-        with open(_CV_TEMPLATE, "r") as f:
+        with open(template, "r") as f:
             tex_content = f.read()
     except FileNotFoundError:
-        logger.error(f"cv_master.tex not found at {_CV_TEMPLATE}")
+        logger.error(f"CV template not found: {template}")
         return fpath
 
     with open(fpath, "w") as f:
