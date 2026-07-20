@@ -1,0 +1,26 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Database (job history is local only)
+*.db
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# macOS
+.DS_Store
+
+# Output files (go to iCloud, not git)
+*.pdf
+*.xlsx
+*.tex
+photo.png
