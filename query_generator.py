@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 
 def generate_queries(
     client: anthropic.Anthropic,
-    location: str = "Dubai, UAE",
+    location: str = "UAE, Saudi Arabia, and Qatar",
     count: int = 10,
 ) -> list[str]:
     """
@@ -47,18 +47,19 @@ Generate exactly {count} Google Jobs search query strings that will surface rele
 Rules:
 - Each query must be something you'd type directly into Google Jobs or LinkedIn Jobs
 - Distribute queries across these target role categories — cover at least 4-5 different categories per run:
-  1. Technical Operations (Head of Technical Operations, Director of Operations, VP Operations)
-  2. Product Management (Head of Product, Senior PM, Portfolio Manager — mobile/telecom/IoT/devices)
-  3. Account Management (Senior Account Manager, Key Account Manager, Strategic Account Manager, National Account Manager)
-  4. Partnerships & Alliances (Partner Manager, Alliance Manager, Channel Manager, Channel Development Manager)
-  5. Digital Transformation (Digital Transformation Manager, Head of Digital, Digital Operations Manager)
-  6. Technology Management (Head of Technology, Technology Manager, Technical Director)
-  7. Project & Programme Delivery (Programme Manager, Delivery Manager, Technical Programme Manager, PMO Director)
-  8. General & Regional Management (General Manager, Country Manager, Regional Manager, Regional Director)
-  9. Data, Analytics & Consulting (Head of Analytics, Business Intelligence Manager, Technology Consultant, Management Consultant, Solutions Sales Manager)
+  1. Regional & Executive Leadership (Regional Business Transformation Executive/Director, VP Regional Operations, Regional Director)
+  2. Technical Operations (Head of Technical Operations, Director of Operations, VP Operations)
+  3. Product Management (Head of Product, Senior PM, Portfolio Manager — mobile/telecom/IoT/devices)
+  4. Account Management (Senior Account Manager, Key Account Manager, Strategic Account Manager, National Account Manager)
+  5. Partnerships & Alliances (Partner Manager, Alliance Manager, Channel Manager, Channel Development Manager, Strategic Partnerships Director)
+  6. Digital Transformation (Digital Transformation Manager, Head of Digital, Digital Operations Manager)
+  7. Technology Management (Head of Technology, Technology Manager, Technical Director)
+  8. Project & Programme Delivery (Programme Manager, Delivery Manager, Technical Programme Manager, PMO Director)
+  9. General & Regional Management (General Manager, Country Manager, Regional Manager, Regional Director)
+  10. Data, Analytics & Consulting (Head of Analytics, Business Intelligence Manager, Technology Consultant, Management Consultant, Solutions Sales Manager)
 - Do NOT put all queries into just one or two categories — spread across at least 4-5 categories per run
 - Cover a range of seniority levels (Head, Director, Senior Manager, VP) within each query
-- Tailor queries to the job market context of {location} — relevant industries, major employers, typical role titles
+- Tailor queries to the job market context of {location} — relevant industries, major employers, typical role titles; spread queries across the different markets in {location} rather than concentrating on just one
 - Vary the role titles — do NOT repeat the same role with just a different location keyword
 - Return ONLY a JSON array of strings — no explanation, no markdown
 

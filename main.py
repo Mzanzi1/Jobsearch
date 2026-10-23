@@ -44,6 +44,23 @@ logger = logging.getLogger(__name__)
 db = JobDatabase(DB_PATH)
 claude = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
 
+# Per-query SerpAPI targeting: Gordon is open to UAE, Saudi Arabia, and Qatar.
+# Google Jobs (via SerpAPI) has no location param — only a country-bias `gl` code
+# plus free-text appended to the query, so we infer the target market from the
+# query text itself rather than always forcing "Dubai UAE" onto every search.
+_SERPAPI_MARKETS = [
+    (("saudi arabia", "riyadh", "jeddah", "ksa"), "sa", "Saudi Arabia"),
+    (("qatar", "doha"), "qa", "Qatar"),
+]
+
+
+def _serpapi_location_for(query: str) -> tuple[str, str]:
+    q = query.lower()
+    for keywords, gl, suffix in _SERPAPI_MARKETS:
+        if any(kw in q for kw in keywords):
+            return gl, suffix
+    return "ae", "Dubai UAE"
+
 
 def run_scan():
     logger.info(f"=== Job scan started {datetime.now().strftime('%Y-%m-%d %H:%M')} ===")
@@ -51,11 +68,12 @@ def run_scan():
 
     new_jobs: list[dict] = []
 
-    queries = generate_queries(claude, location="Dubai, UAE")
+    queries = generate_queries(claude, location="UAE, Saudi Arabia, and Qatar")
     for i, query in enumerate(queries):
         logger.info(f"Searching: '{query}'")
+        gl, location_suffix = _serpapi_location_for(query)
         serpapi_results = (
-            search_jobs(query, SERPAPI_KEY, location_suffix="Dubai UAE", gl="ae")
+            search_jobs(query, SERPAPI_KEY, location_suffix=location_suffix, gl=gl)
             if i < SERPAPI_QUERIES_PER_RUN
             else []
         )

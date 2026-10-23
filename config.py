@@ -26,19 +26,29 @@ PROFILE = {
     "email": "mad.gordon@gmail.com",
     "phone": "+971 56 322 7276",
     "location": "Dubai, UAE",
+    "open_to_locations": ["UAE", "Saudi Arabia", "Qatar", "Europe"],
+    "citizenship": ["German (EU Passport)", "South African"],
     "linkedin": "linkedin.com/in/gordonmcarthur",
-    "headline": "Technical Operations Director | Strategic Partnerships | Digital Transformation | MENA & Africa",
-    "availability": "Immediate (1 month notice)",
-    "work_rights": "UAE Employment Visa — transferable",
+    "headline": (
+        "Regional Business Transformation Executive | Digital Transformation | Strategic Planning | "
+        "Operational Excellence | AI-Enabled Business Leadership | Strategic Partnerships | Customer Success"
+    ),
+    "availability": "Immediate",
+    "work_rights": "UAE Employment Visa — transferable; German (EU) and South African citizenship",
     "languages": ["English (Native)", "German (Fluent)", "Afrikaans (Fluent)"],
     "summary": (
-        "Director-level professional with 30+ years across the mobile technology ecosystem, targeting senior "
-        "roles across: Technical Operations, Strategic Partnerships & Account Management, Digital "
-        "Transformation & Programme Delivery, and General/Regional Management. Career spans all three sides "
-        "of the industry: operator (Vodacom), OEM (Samsung, Sony Mobile/Sony Ericsson, Lenovo/Motorola), and "
-        "technology platform (PayJoy). Currently Head of Technical Operations — MENA at Samsung Electronics, "
-        "Dubai, leading regional technology operations, IoT and 5G device ecosystems, carrier technical "
-        "relationships, and operational analytics across 20+ markets. "
+        "Regional Business Transformation Executive with 30+ years of international leadership experience "
+        "driving business performance and revenue growth across the Middle East and Africa, open to roles "
+        "across the UAE, Saudi Arabia, Qatar, and Europe. Proven success leading regional operations, digital "
+        "transformation, strategic partnerships, and enterprise technology programmes for globally recognised "
+        "organisations including Samsung Electronics, PayJoy, Lenovo/Motorola, Sony Mobile, and Vodacom. "
+        "Recognised for building high-performing regional organisations, strengthening strategic customer and "
+        "partner relationships, and delivering measurable operational improvements through technology, process "
+        "optimisation, and AI-enabled decision-making. Career spans all three sides of the industry: operator "
+        "(Vodacom), OEM (Samsung, Sony Mobile/Sony Ericsson, Lenovo/Motorola), and technology platform "
+        "(PayJoy). Currently Head of Technical Operations — MENA at Samsung Electronics, Dubai, leading "
+        "regional technology operations, IoT and 5G device ecosystems, carrier technical relationships, and "
+        "operational analytics across 20+ markets and 40+ operator, OEM, and regulator partnerships. "
         "Account and partnership record: restarted the MTN account for Sony Mobile during global restructure; "
         "grew Cell C to 5% of South African business; relaunched Motorola into four South African operators; "
         "owned operator and distribution partnerships across five African markets at PayJoy (300K+ unit sales "
@@ -46,9 +56,9 @@ PROFILE = {
         "Digital transformation and programme delivery: led Samsung MENA reporting digitalisation (60% time "
         "reduction via automated BI), designed PayJoy Africa's complete digital operations infrastructure "
         "from scratch (5x volume growth), championed Agile adoption at Lenovo/Motorola. "
-        "MBA from Hult International Business School (Dubai), PGP in Data Science & Business Analytics from "
-        "McCombs School of Business, UT Austin. Fluent in English, German, and Afrikaans. "
-        "Immediate availability, UAE Employment Visa transferable."
+        "MBA from Hult International Business School (Dubai, completed 2026), PGP in Data Science & Business "
+        "Analytics from McCombs School of Business, UT Austin. Fluent in English, German, and Afrikaans. "
+        "Available immediately."
     ),
     "experience": [
         {
@@ -137,7 +147,7 @@ PROFILE = {
             "institution": "Hult International Business School",
             "degree": "Master of Business Administration (MBA)",
             "field": "Business Administration & Management",
-            "period": "2024 – 2026",
+            "period": "2024 – 2026 (Completed)",
         },
         {
             "institution": "McCombs School of Business, UT Austin",
@@ -165,6 +175,8 @@ PROFILE = {
         },
     ],
     "skills": [
+        "Strategic Planning", "Regional Operations Management", "Business Strategy",
+        "Executive Stakeholder Management", "Partner Ecosystem Development", "Revenue Growth",
         "OEM Account Management", "Carrier & Operator Relationship Management",
         "Partner & Distributor Development", "Technical Account Management",
         "Commercial Negotiation", "Stakeholder Management (C-suite to engineering)",
@@ -173,22 +185,25 @@ PROFILE = {
         "IoT Ecosystem Architecture & Device Management", "IMEI Device Management",
         "VAS/WASP Platforms", "Mobile Fintech & Mobile Money API Integration",
         "OEM Firmware & OS Lifecycle", "GSMA & 3GPP Standards", "Cloud (AWS, Azure)",
-        "Python for Data Analysis & Automation", "Machine Learning",
+        "AI Integration", "Python for Data Analysis & Automation", "Machine Learning",
         "Predictive Analytics & Demand Forecasting", "Business Intelligence & KPI Dashboard Design",
-        "Power BI", "Tableau", "AI Tool Integration into Operational Workflows",
+        "Power BI", "Tableau", "SAP", "Salesforce", "AI Tool Integration into Operational Workflows",
         "Technical Operations & Service Management", "Digital Transformation Programme Leadership",
         "Product Portfolio & Lifecycle Management", "Agile & Scrum",
-        "Quality Assurance & Technical Standards Governance", "Process Automation",
-        "Change Management", "P&L Management & Budget Governance",
+        "Quality Assurance & Technical Standards Governance", "Process Optimization & Automation",
+        "Change Management", "Talent Development", "Cross-Functional Collaboration",
+        "P&L Management & Budget Governance",
         "MENA, GCC & SSA Regional Operations (20+ markets)",
     ],
     "achievements": [
+        "Regional Operations Management: Directed regional technology operations and strategic partnerships across 20+ international markets, supporting enterprise customers, operators, and regulatory bodies throughout the GCC, Levant, and North Africa.",
+        "Executive Stakeholder Management: Developed and strengthened long-term executive relationships with 40+ operators, OEMs, and regulators including STC, du, MTN, Vodafone, Zain, Etisalat, TDRA (UAE), and CITC (Saudi Arabia).",
         "MTN Account Recovery (Sony Mobile): Restarted a dormant tier-one operator account during global restructure via three new products.",
         "Cell C Account Build (Sony Ericsson): Grew account from zero to 5% of South African business.",
         "Motorola Brand Relaunch (Lenovo): Re-introduced brand into four South African operators including new distributor onboarding.",
         "Operator Channel Growth (PayJoy): Spearheaded 2G→3G and 3G→4G strategies expanding presence across Sub-Saharan Africa.",
-        "Digital Transformation (Samsung MENA): Reduced reporting time by 60% via automated BI dashboards across 20+ markets.",
-        "Team Scale (PayJoy Africa): Grew cross-border team from 2 to 70+ headcount achieving 300K+ unit sales target.",
+        "AI-Driven Digital Transformation (Samsung MENA): Reduced reporting effort by 60% via AI-assisted analytics and automated BI dashboards across 20+ markets.",
+        "Team Leadership & Commercial Growth (PayJoy Africa): Grew cross-border team from 2 to 70+ headcount, supporting US$800K+ recurring revenue and achieving 300K+ unit sales target.",
     ],
     "sectors": [
         "Consumer Electronics", "Mobile Telecommunications", "Fintech & Mobile Finance",
@@ -206,11 +221,17 @@ PROFILE = {
 }
 
 # Job search queries — fallback list used if Claude query generation fails.
-# Covers all target role categories; the dynamic generator distributes across them each run.
+# Covers all target role categories across the UAE, Saudi Arabia, Qatar, and Europe;
+# the dynamic generator distributes across them each run.
 SEARCH_QUERIES = [
+    # Regional & Executive Leadership
+    "Regional Business Transformation Director MENA",
+    "Regional Business Transformation Executive GCC",
+    "VP Regional Operations Middle East",
     # Technical Operations
     "Head of Technical Operations MENA Dubai",
     "Director Technical Operations IoT 5G UAE",
+    "Director Technical Operations Saudi Arabia",
     # Product Management
     "Head of Product Management Mobile Devices MENA",
     "Director Product Management Consumer Electronics UAE",
@@ -222,13 +243,17 @@ SEARCH_QUERIES = [
     "Partner Manager Mobile Technology UAE Dubai",
     "Alliance Manager Channel Director Telecom MENA",
     "Channel Development Manager Consumer Electronics UAE",
+    "Strategic Partnerships Director Saudi Arabia Qatar",
     # Digital Transformation
     "Digital Transformation Manager Technology Dubai",
     "Head of Digital Operations UAE MENA",
+    "Head of Digital Transformation Saudi Arabia",
     # Technology & General Management
     "Head of Technology Mobile IoT Dubai",
     "General Manager Technology MENA UAE",
     "Country Manager Mobile Technology Dubai",
+    "Country Manager Saudi Arabia",
+    "Regional Director Qatar Doha",
     # Project & Programme Delivery
     "Programme Manager Technical Delivery UAE Dubai",
     "Senior Project Manager Digital Transformation MENA",
@@ -240,4 +265,7 @@ SEARCH_QUERIES = [
     "Technology Consultant Senior Manager UAE",
     "Management Consultant Technology Transformation MENA",
     "Solutions Sales Manager Technology MENA Dubai",
+    # Europe
+    "Regional Business Transformation Executive Europe",
+    "Director Digital Transformation Germany",
 ]
